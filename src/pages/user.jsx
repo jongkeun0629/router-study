@@ -27,7 +27,7 @@ const User = () => {
     <div className="bg-green-200 min-h-screen flex flex-col gap-4 justify-center items-center">
       {user && (
         <div>
-          <h1>🧑‍💼 유저 정보</h1>
+          <h1 className="font-bold text-xl text-center">🧑‍💼 유저 정보</h1>
           <p>
             <strong>이름:</strong> {user.name}
           </p>

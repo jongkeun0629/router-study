@@ -24,7 +24,7 @@ const Users = () => {
 
   return (
     <div className="bg-orange-200 min-h-screen flex flex-col gap-8 justify-center items-center">
-      <h1 className="mt-8 font-bold text-xl">유저 목록</h1>
+      <h1 className="font-bold text-xl">유저 목록</h1>
       <ul>
         {users.map((user) => (
           <li
